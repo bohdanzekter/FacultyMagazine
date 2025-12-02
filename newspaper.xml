@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Newspaper>
+	<Article Title="Перемога на олімпіаді" Author="Іванов І.І." Category="Освіта" Date="2023-10-01">
+		<Annotation>Студенти факультету зайняли перше місце.</Annotation>
+		<FilePath>/files/olymp.pdf</FilePath>
+		<Reviews>
+			<Review User="Petro">Чудова новина!</Review>
+			<Review User="Admin">Вітаємо.</Review>
+		</Reviews>
+	</Article>
+
+	<Article Title="Новий розклад" Author="Петров П.П." Date="2023-10-02">
+		<Annotation>Зміни в розкладі на другий семестр.</Annotation>
+		<FilePath>/files/schedule.jpg</FilePath>
+		<Reviews>
+			<Review User="Student1">Коли буде доступно?</Review>
+		</Reviews>
+	</Article>
+
+	<Article Title="Конкурс талантів" Author="Сидорова О.О." Category="Культура" Date="2023-10-05">
+		<Annotation>Запрошуємо всіх бажаючих на кастинг.</Annotation>
+		<FilePath>/files/talent.png</FilePath>
+		<Reviews>
+			<Review User="Anna">Я прийду!</Review>
+		</Reviews>
+	</Article>
+</Newspaper>

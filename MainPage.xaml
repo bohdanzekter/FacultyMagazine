@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FacilityMagazine.MainPage"
+             Title="Мережна газета факультету">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Button Text="Завантажити XML файл" 
+                    Clicked="OnLoadFileClicked" 
+                    />
+
+            <Label x:Name="FilePathLabel" Text="Файл не обрано" FontSize="12" TextColor="Gray"/>
+
+            <Frame BorderColor="Gray" Padding="10">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Параметри пошуку" FontAttributes="Bold"/>
+
+                    <Label Text="Оберіть автора (з файлу):"/>
+                    <Picker x:Name="AuthorPicker" Title="Всі автори"/>
+
+                    <Label Text="Ключове слово (в назві чи анотації):"/>
+                    <Entry x:Name="KeywordEntry" Placeholder="Введіть текст..."/>
+
+                    <Label Text="Метод аналізу (Стратегія):"/>
+                    <Picker x:Name="StrategyPicker" SelectedIndex="0">
+                        <Picker.ItemsSource>
+                            <x:Array Type="{x:Type x:String}">
+                                <x:String>SAX API</x:String>
+                                <x:String>DOM API</x:String>
+                                <x:String>LINQ to XML</x:String>
+                            </x:Array>
+                        </Picker.ItemsSource>
+                    </Picker>
+
+                    <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <Button Text="Пошук" Clicked="OnSearchClicked" WidthRequest="100"/>
+                        <Button Text="Clear" Clicked="OnClearClicked" WidthRequest="100"/>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Трансформувати в HTML" Clicked="OnTransformClicked" 
+                    BackgroundColor="Green" TextColor="White"/>
+
+            <Label Text="Результати:" FontAttributes="Bold" FontSize="18"/>
+            <Editor x:Name="ResultsEditor" 
+                    IsReadOnly="True" 
+                    HeightRequest="200"/>
+
+            <Button Text="Вихід" Clicked="OnExitClicked"  Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
